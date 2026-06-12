@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-12T10:20:00Z",
+  "_captured_run_id": "r_019ebb56e1dc73a0bf2da7e8984bf6d5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote THREE (10 rows, 60 columns).",
+    "NOTE: Wrote FOUR (10 rows, 99 columns).",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

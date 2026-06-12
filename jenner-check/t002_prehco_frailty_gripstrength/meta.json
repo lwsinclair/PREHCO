@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_prehco_frailty_gripstrength",
+  "source_file": "Prehco fraility code 1.20.2021 trb - gripstrength.sas",
+  "source_blob_sha": "",
+  "source_commit": "a38c927",
+  "tier": "mock_data",
+  "notes": "PREHCO frailty phenotype grip strength categorization. External LIBNAME HOME replaced with inline DATALINES mock data (15 rows). Applies Fried frailty grip strength thresholds stratified by sex (WOM_GENDER) and BMI quartile, plus chair stand time (GETUP) cutoff at 9 seconds. All threshold logic from the original script preserved exactly. Outputs: PROC FREQ crosstab of sex by grip weakness category, PROC MEANS of physical performance measures by sex."
+}

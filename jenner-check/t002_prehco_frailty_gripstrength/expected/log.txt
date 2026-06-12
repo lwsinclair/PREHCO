@@ -1,0 +1,28 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA PREHCODATAREDUCED01202021
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote PREHCODATAREDUCED01202021 (15 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA PREHCODATAREDUCED01212021
+
+
+NOTE: Read 15 rows from PREHCODATAREDUCED01202021.
+NOTE: Wrote PREHCODATAREDUCED01212021 (15 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_wom_gender_grip_1_w2cat.spec.json
+NOTE: ODS plot written: freq_getup_w1cat.spec.json
+NOTE: ODS plot written: freq_getup_w2cat.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

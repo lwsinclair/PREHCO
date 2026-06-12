@@ -1,0 +1,91 @@
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+FEM_GENDER    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+0                     5     50.00            5        50.00
+1                     5     50.00           10       100.00
+
+                                  Cumulative    Cumulative
+DIAB    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+0               6     60.00            6        60.00
+1               4     40.00           10       100.00
+
+                                 Cumulative    Cumulative
+HTN    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+0              5     50.00            5        50.00
+1              5     50.00           10       100.00
+
+                                    Cumulative    Cumulative
+STROKE    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+0                 8     80.00            8        80.00
+1                 2     20.00           10       100.00
+
+                                         Cumulative    Cumulative
+PAINSTATUS1    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+0                      6     60.00            6        60.00
+1                      4     40.00           10       100.00
+
+                                         Cumulative    Cumulative
+PAINSTATUS2    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+0                      6     60.00            6        60.00
+1                      4     40.00           10       100.00
+
+                                         Cumulative    Cumulative
+CHRONICPAIN    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+0                      7     70.00            7        70.00
+1                      3     30.00           10       100.00
+
+                                       Cumulative    Cumulative
+NOVELPAIN    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+0                    6     85.71            6        85.71
+1                    1     14.29            7       100.00
+
+                                  Cumulative    Cumulative
+SCI1    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+0               5     50.00            5        50.00
+1               5     50.00           10       100.00
+
+                                  Cumulative    Cumulative
+DEP1    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+0               4     40.00            4        40.00
+1               4     40.00            8        80.00
+2               1     10.00            9        90.00
+3               1     10.00           10       100.00
+
+                                     Cumulative    Cumulative
+COG_IMP    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+0                  6     60.00            6        60.00
+1                  4     40.00           10       100.00
+
+                                  Cumulative    Cumulative
+RACE    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+1               2     20.00            2        20.00
+2               2     20.00            4        40.00
+3               5     50.00            9        90.00
+4               1     10.00           10       100.00
+                                                  The MEANS Procedure
+
+ Variable         N           Mean        Std Dev        Minimum        Maximum
+ ------------------------------------------------------------------------------
+ AGE             10     73.5000000      5.6025788     65.0000000     83.0000000
+ COG1            10     12.1000000      3.8137179      6.0000000     18.0000000
+ COG2            10     10.5000000      4.2491829      4.0000000     17.0000000
+ GDS1            10      5.7000000      3.4009803      1.0000000     12.0000000
+ GDS2            10      6.0000000      2.8674418      2.0000000     11.0000000
+ VASC_COMP       10      1.2000000      1.4757296      0.0000000      4.0000000
+ EXP_COG         10     15.6295590      1.2232471     13.4543200     17.8855600
+ COGDIFF         10      3.5295590      2.8124327     -0.1144400      7.4543200
+ ------------------------------------------------------------------------------
+

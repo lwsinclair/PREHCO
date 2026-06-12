@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_prehco_data_merge_clean",
+  "source_file": "PREHCO DATA MERGE AND CLEAN.sas",
+  "source_blob_sha": "",
+  "source_commit": "a38c927",
+  "tier": "mock_data",
+  "notes": "PREHCO two-wave longitudinal data merge and clean script. External LIBNAME SASDATA replaced with inline DATALINES mock data (10 rows, matching column structure). All variable recoding logic preserved: negative-value cleaning, health condition dummies (DIAB/HTN/MI/CHF/STROKE), pain trajectory variables (PAINSTATUS1/2/CHRONICPAIN/NOVELPAIN), SCI, GDS depression categories, regression-based cognitive impairment score (EXP_COG). Outputs: PROC FREQ tables for key categorical variables, PROC MEANS for continuous variables."
+}
